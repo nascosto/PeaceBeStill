@@ -119,8 +119,12 @@ html[data-peacebestill~="ads"] ytd-app :is(ytd-rich-item-renderer:has(ytd-ad-slo
 /* ---- Watch page --------------------------------------------------------- */
 
 /* The whole column beside the video (related videos, chat, playlist), and the
-   chat where theatre mode moves it, beside the player (see liveChat below) */
-html[data-peacebestill~="relatedVideos"] :is(ytd-watch-flexy #secondary, ytd-watch-flexy[live-chat-present-and-expanded] #panels-full-bleed-container:not(:has(ytd-engagement-panel-section-list-renderer[visibility="ENGAGEMENT_PANEL_VISIBILITY_EXPANDED"]))) { display: none !important; }
+   chat where theatre mode moves it, beside the player (see liveChat below).
+   In a window too narrow for two columns, YouTube moves the related list,
+   the playlist and the chat out of the column into #below, under the video;
+   they go from there too. Not #panels, which moves with them: that holds the
+   transcript and the other panels you open yourself. */
+html[data-peacebestill~="relatedVideos"] :is(ytd-watch-flexy #secondary, ytd-watch-flexy #below :is(#related, ytd-playlist-panel-renderer#playlist, #chat-container), ytd-watch-flexy[live-chat-present-and-expanded] #panels-full-bleed-container:not(:has(ytd-engagement-panel-section-list-renderer[visibility="ENGAGEMENT_PANEL_VISIBILITY_EXPANDED"]))) { display: none !important; }
 /* Ambient mode (dark theme) paints a blurred copy of the video at one and a
    half times the player's width, so it reaches a quarter of the player past
    each side. The column beside the video normally sits under that; without it
@@ -174,6 +178,16 @@ html[data-peacebestill~="ask"] :is(yt-video-description-youchat-section-view-mod
 
 /* Description: the AI-generated "Summary" block */
 html[data-peacebestill~="summary"] ytd-structured-description-content-renderer #video-summary { display: none !important; }
+
+/* Description: "People mentioned", the row of people the video is about.
+   Keyed on the element, not its translated heading, so any other list YouTube
+   builds the same way goes with it. Music is a card list, not this, and
+   stays with descriptionCards. */
+html[data-peacebestill~="descriptionPeople"] ytd-structured-description-content-renderer yt-video-attributes-section-view-model { display: none !important; }
+
+/* Description: the "Video details" box at the end (date, views, likes), an
+   item section YouTube names video-details-section */
+html[data-peacebestill~="descriptionVideoDetails"] ytd-structured-description-content-renderer ytd-item-section-renderer[section-identifier="video-details-section"] { display: none !important; }
 
 /* ---- Player ------------------------------------------------------------- */
 

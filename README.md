@@ -15,7 +15,7 @@ and runs only on its own site.
 
 ## PeaceBeStill - YouTube
 
-> Make YouTube "Be Still". Fully configurable with 46 options.
+> Make YouTube "Be Still". Fully configurable with 48 options.
 
 Every feature is a switch on the options page, grouped by where it acts and
 nested under the switch it depends on. Turning a switch on takes away the ones
@@ -34,7 +34,8 @@ and their values are kept, so turning it back off brings them back as they were.
   surveys, upcoming videos and their Notify me button, the “Most relevant”
   block YouTube puts above the uploads in Subscriptions, and the loading
   placeholders a feed leaves behind at its end
-- the watch page: the whole column beside the video or just its
+- the watch page: the whole column beside the video (and the related list,
+  playlist and chat a narrower window moves under the video) or just its
   recommendations, live chat, the playlist panel, fundraisers, merch, comments
   and their profile photos, and everything under the video -- title, channel,
   buttons, views and description -- or any of the views line, buttons row,
@@ -42,7 +43,7 @@ and their values are kept, so turning it back off brings them back as they were.
 - the description: opened automatically with its "Show less" dropped, and its
   channel row, its transcript / podcast / chapters / music and "How this was
   made" cards, its hashtags and link chips, YouTube's AI "Ask" card and button,
-  and the AI-generated summary
+  the AI-generated summary, "People mentioned", and the "Video details" box
 - the player: autoplay switched off with its toggle hidden, the end-screen
   video wall and cards, info cards and the channel watermark -- in YouTube
   players embedded on other sites as well as on YouTube itself

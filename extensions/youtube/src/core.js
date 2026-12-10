@@ -31,6 +31,8 @@
     ["footer", "Hide About / Press / Copyright block under sidebar", false, HEADER],
     ["ask", "Hide YouTube's AI “Ask” button and card", false, WATCH],
     ["summary", "Hide AI-generated video summary", false, WATCH, "description"],
+    ["descriptionPeople", "Hide “People mentioned” in description", false, WATCH, "description"],
+    ["descriptionVideoDetails", "Hide “Video details” box (date, views, likes) in description", false, WATCH, "description"],
     ["upcoming", "Hide upcoming videos and their Notify me button in Subscriptions feed", false, HOME, "subscriptions"],
     // YouTube's own picks from your subscriptions, put above the uploads.
     ["mostRelevant", "Hide “Most relevant” section and its Show more button in Subscriptions feed", false, HOME, "subscriptions"],
